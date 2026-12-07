@@ -5,12 +5,12 @@ window.SP_MEM_SITE = {
     code: "https://github.com/Jensassss/SP-Mem"
   },
 
-  citation: `@misc{wang2026whatrememberreveal,
-  title         = {What to Remember, What to Reveal: Privacy-Aware Memory for Conversational Agents},
-  author        = {Wang, Wenjie and Si, Wenhe and Xu, Xinyue and Xu, Yue},
-  year          = {2026},
-  eprint        = {2608.16551},
-  archivePrefix = {arXiv}
+  citation: `@inproceedings{wang2026what,
+  title     = {What to Remember, What to Reveal: Privacy-Aware Memory for Conversational Agents},
+  author    = {Wenjie Wang and Wenhe Si and Xinyue Xu and Yue Xu},
+  booktitle = {The Fortieth Annual Conference on Neural Information Processing Systems},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=mLdUy1WYEJ}
 }`,
 
   // Paper Figure 4 source values, retained for future editing. The live page uses
